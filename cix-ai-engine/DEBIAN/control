@@ -1,0 +1,9 @@
+Package: cix-ai-engine
+Version: 2.0.0-ubuntu-26.04
+Architecture: arm64
+Maintainer: Cix OS team
+Depends: python3-pip, cix-noe-umd (>= 3.0.0)
+Section: utils
+Priority: optional
+Multi-Arch: foreign
+Description: cix-ai-engine package

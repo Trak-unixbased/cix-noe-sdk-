@@ -1,0 +1,16 @@
+#!/bin/sh
+set -e
+
+DKMS_NAME="aipu"
+DKMS_VERSION="6.2.0"
+
+case "$1" in
+    remove|upgrade|deconfigure)
+        # Correction de la syntaxe tronquée
+        if command -v dkms >/dev/null 2>&1 && dkms status -m "$DKMS_NAME" -v "$DKMS_VERSION" >/dev/null 2>&1; then
+            dkms remove -m "$DKMS_NAME" -v "$DKMS_VERSION" --all || true
+        fi
+    ;;
+esac
+
+exit 0

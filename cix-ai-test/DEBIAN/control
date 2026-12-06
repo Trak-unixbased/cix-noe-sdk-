@@ -1,0 +1,8 @@
+Package: cix-ai-test
+Version: 1.0.1-ubuntu-26.04
+Architecture: arm64
+Maintainer: Cix OS team
+Depends: libc6 (>= 2.34)
+Section: utils
+Priority: optional
+Description: cix-ai-test package

@@ -1,0 +1,8 @@
+Package: cix-npu-umd
+Version: 3.2.0-ubuntu-26.04
+Architecture: arm64
+Maintainer: Cix OS team
+Depends: libc6 (>= 2.34)
+Section: utils
+Priority: optional
+Description: cix-npu-umd package

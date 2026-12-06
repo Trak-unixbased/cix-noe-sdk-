@@ -1,0 +1,9 @@
+Package: cix-npu-driver-dkms
+Version: 6.2.0-ubuntu-26.04
+Architecture: all
+Maintainer: Cix OS team
+Depends: dkms
+Section: kernel
+Priority: optional
+Multi-Arch: foreign
+Description: CIX NPU driver DKMS package

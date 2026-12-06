@@ -1,0 +1,9 @@
+Package: cix-noe-umd
+Version: 3.1.4-ubuntu-26.04
+Architecture: arm64
+Maintainer: Cix OS team
+Depends: python3-pip
+Section: utils
+Priority: optional
+Multi-Arch: foreign
+Description: cix-noe-umd package

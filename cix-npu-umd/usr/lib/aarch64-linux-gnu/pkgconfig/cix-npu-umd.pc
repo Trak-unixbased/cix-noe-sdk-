@@ -1,0 +1,12 @@
+prefix=/usr
+exec_prefix=/usr
+libdir=${prefix}/share/cix/lib
+includedir=${prefix}/share/cix/include
+
+Name: cix-npu-umd
+Description: CIX NPU user mode dirver
+Version: 0.0.1
+Requires: 
+Libs: -L${libdir} -laipudrv
+Libs.private: -lm -ldl -lpthread -lrt
+Cflags: -I${includedir}

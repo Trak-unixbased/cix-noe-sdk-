@@ -1,0 +1,13 @@
+
+#!/bin/sh
+set -e
+
+PIP_OPTIONS=""
+if pip3 install --help 2>/dev/null | grep -q -- '--break-system-packages'; then
+    PIP_OPTIONS="--break-system-packages"
+fi
+
+# Installation globale sur l'environnement système d'Ubuntu 26.04
+pip3 install /usr/share/cix/pypi/libnoe-*-py3-none-manylinux2014_aarch64.whl $PIP_OPTIONS
+
+exit 0

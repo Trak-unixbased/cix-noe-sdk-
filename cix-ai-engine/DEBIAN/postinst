@@ -1,0 +1,20 @@
+
+#!/bin/sh
+set -e
+
+# Utilisation du module pip lié au Python système
+PIP_CMD="python3 -m pip"
+PIP_OPTIONS="--no-index --find-links=/usr/share/cix/pypi"
+
+# Ubuntu 26.04 applique la PEP 668, ce flag est donc requis pour une installation globale
+if $PIP_CMD install --help 2>/dev/null | grep -q -- '--break-system-packages'; then
+    PIP_OPTIONS="$PIP_OPTIONS --break-system-packages"
+fi
+
+# Installation simultanée pour garantir une résolution correcte des dépendances locales
+$PIP_CMD install $PIP_OPTIONS \
+    /usr/share/cix/pypi/noe_engine-*.whl \
+    /usr/share/cix/pypi/mnn_engine-*.whl \
+    /usr/share/cix/pypi/cix_engine-*.whl
+
+exit 0
